@@ -81,7 +81,7 @@ const ProductList = () => {
 
   return (  
     <div className="product-page">
-      <h1>Products ni Adham</h1>
+      <h1>Milkie Glow Soaps</h1>
 
       <section className="form-section">
         <ProductForm
